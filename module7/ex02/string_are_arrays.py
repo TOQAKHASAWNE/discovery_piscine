@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
 import sys
 
-if len(sys.argv) != 2 or "z" not in sys.argv[1]:
+if len(sys.argv) != 2:
     print("none")
 else:
-    for char in sys.argv[1]:
-        if char == "z":
+    count = 0
+
+    for character in sys.argv[1]:
+        if character == "z":
             print("z", end="")
-    print()
+            count += 1
+
+    if count == 0:
+        print("none")
+    else:
+        print()

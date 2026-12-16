@@ -4,6 +4,6 @@ import sys
 if len(sys.argv) == 1:
     print("none")
 else:
-    for param in sys.argv[1:]:
-        if not param.endswith("ism"):
-            print(param + "ism")
+    for parameter in sys.argv[1:]:
+        if not parameter.endswith("ism"):
+            print(parameter + "ism")
